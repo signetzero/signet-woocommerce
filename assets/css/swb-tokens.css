@@ -1,0 +1,60 @@
+/**
+ * Signet WooCommerce Bridge admin design tokens.
+ *
+ * The admin palette. Custom properties on :root rather than literals, so a
+ * store can re-theme the screen by overriding these alone.
+ *
+ * --swb-brand is a background and decoration colour only: about 1.5:1 on
+ * white. Gold text and icons use --swb-brand-deep.
+ *
+ * @package Signet WooCommerce Bridge
+ * @since   1.3.0
+ */
+
+:root {
+	/* Brand ------------------------------------------------------------- */
+	--swb-brand: #ffd957;
+	--swb-brand-strong: #f7c531;
+	--swb-brand-deep: #a97c07;
+	--swb-brand-soft: #fff8e2;
+	--swb-brand-tint: #fffcf0;
+	--swb-brand-ring: rgba(247, 197, 49, 0.40);
+
+	/* Ink and neutrals -------------------------------------------------- */
+	--swb-ink: #262e33;
+	--swb-ink-hover: #364149;
+	--swb-text: #262e33;
+	--swb-muted: #6b7280;
+	--swb-faint: #9ca3af;
+	--swb-line: #e7e4dc;
+	--swb-line-strong: #d5d1c6;
+	--swb-surface: #ffffff;
+	--swb-canvas: #faf8f4;
+	--swb-canvas-soft: #f4f1ea;
+
+	/* Status ------------------------------------------------------------ */
+	--swb-success: #2f9e79;
+	--swb-success-soft: #e8f6f1;
+	--swb-success-line: #bfe5d8;
+	--swb-danger: #d9482c;
+	--swb-danger-soft: #fdeee9;
+	--swb-danger-line: #f6c9bd;
+	--swb-warning: #c47f04;
+	--swb-warning-soft: #fdf4e3;
+	--swb-warning-line: #f3ddab;
+	--swb-info: #2f6fed;
+	--swb-info-soft: #eef3fe;
+	--swb-info-line: #cbdcfb;
+
+	/* Composites -------------------------------------------------------- */
+	--swb-gradient-brand: linear-gradient(135deg, #ffd957 0%, #f7bd2e 100%);
+	--swb-gradient-ink: linear-gradient(135deg, #313b41 0%, #1c2327 100%);
+
+	--swb-shadow-sm: 0 1px 3px rgba(38, 46, 51, 0.08);
+	--swb-shadow-md: 0 4px 16px rgba(38, 46, 51, 0.09);
+	--swb-shadow-lg: 0 12px 30px rgba(169, 124, 7, 0.20);
+	--swb-shadow-ink: 0 4px 14px rgba(38, 46, 51, 0.24);
+
+	--swb-radius: 12px;
+	--swb-radius-sm: 8px;
+}

@@ -1,0 +1,228 @@
+/**
+ * The Releases screen, on top of swb-admin.css.
+ *
+ * @package Signet WooCommerce Bridge
+ * @since   1.4.0
+ */
+
+.swb-rel .swb-settings-card {
+	margin-block-end: 20px;
+}
+
+.swb-rel .swb-card-header {
+	justify-content: space-between;
+}
+
+.swb-rel-grid {
+	align-items: start;
+	display: grid;
+	gap: 24px;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+}
+
+.swb-rel h3 {
+	color: var(--swb-ink);
+	font-size: 14px;
+	margin: 0 0 10px;
+}
+
+.swb-rel-grid ul + h3 {
+	margin-block-start: 20px;
+}
+
+.swb-rel-checks,
+.swb-rel-targets,
+.swb-rel-done {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.swb-rel-checks li {
+	border-block-start: 1px solid var(--swb-line);
+	display: grid;
+	gap: 8px;
+	grid-template-columns: 22px minmax(0, 170px) minmax(0, 1fr);
+	margin: 0;
+	padding: 9px 0;
+}
+
+.swb-rel-checks li:first-child,
+.swb-rel-targets li:first-child,
+.swb-rel-done li:first-child {
+	border-block-start: 0;
+	padding-block-start: 0;
+}
+
+.swb-rel-checks strong {
+	color: var(--swb-ink);
+	font-weight: 600;
+}
+
+.swb-rel-checks li > span:last-child {
+	color: var(--swb-muted);
+	overflow-wrap: anywhere;
+}
+
+.swb-rel-checks .is-good .dashicons {
+	color: var(--swb-success);
+}
+
+.swb-rel-checks .is-bad .dashicons {
+	color: var(--swb-danger);
+}
+
+.swb-rel-error {
+	background: var(--swb-danger-soft);
+	border: 1px solid var(--swb-danger-line);
+	border-radius: var(--swb-radius-sm);
+	color: var(--swb-ink);
+	margin: 0 0 16px;
+	padding: 12px 16px;
+}
+
+.swb-rel-notes {
+	color: var(--swb-muted);
+	list-style: disc;
+	margin: 0;
+	padding-inline-start: 18px;
+}
+
+.swb-rel-side {
+	border-inline-start: 1px solid var(--swb-line);
+	padding-inline-start: 24px;
+}
+
+.swb-rel-versions {
+	align-items: baseline;
+	display: flex;
+	flex-wrap: wrap;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 15px;
+	gap: 10px;
+	margin: 0 0 16px;
+}
+
+.swb-rel-versions span {
+	color: var(--swb-muted);
+}
+
+.swb-rel-versions strong {
+	color: var(--swb-ink);
+	font-size: 22px;
+}
+
+.swb-rel-targets {
+	margin-block-end: 18px;
+}
+
+.swb-rel-targets li {
+	border-block-start: 1px solid var(--swb-line);
+	display: flex;
+	gap: 12px;
+	justify-content: space-between;
+	margin: 0;
+	padding: 6px 0;
+}
+
+.swb-rel-targets span {
+	color: var(--swb-muted);
+	white-space: nowrap;
+}
+
+.swb-rel-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.swb-rel-form {
+	margin: 0;
+}
+
+.swb-rel-quiet {
+	color: var(--swb-muted);
+	font-size: 12.5px;
+	margin: 14px 0 0;
+}
+
+.swb-rel-empty p {
+	font-size: 14px;
+	margin: 0 0 6px;
+	max-width: 70ch;
+}
+
+.swb-rel-look {
+	margin-block-end: 24px;
+}
+
+.swb-rel-done li {
+	align-items: center;
+	border-block-start: 1px solid var(--swb-line);
+	display: grid;
+	gap: 14px;
+	grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr) minmax(120px, auto);
+	margin: 0;
+	padding: 12px 0;
+}
+
+.swb-rel-done li > :last-child {
+	justify-self: end;
+}
+
+@media (max-width: 960px) {
+	.swb-rel-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.swb-rel-side {
+		border-block-start: 1px solid var(--swb-line);
+		border-inline-start: 0;
+		padding-block-start: 20px;
+		padding-inline-start: 0;
+	}
+
+	.swb-rel-done li {
+		grid-template-columns: minmax(0, 1fr) auto;
+	}
+
+	.swb-rel-done li > :last-child {
+		justify-self: start;
+	}
+}
+
+@media (max-width: 600px) {
+	.swb-rel-checks li {
+		grid-template-columns: 22px minmax(0, 1fr);
+	}
+
+	.swb-rel-checks li > span:last-child {
+		grid-column: 2;
+	}
+}
+
+.swb-rel code {
+	background: var(--swb-canvas-soft);
+	border-radius: 4px;
+	font-size: 12px;
+	padding: 1px 5px;
+}
+
+.swb-rel-also {
+	margin: 0 0 18px;
+}
+
+.wp-core-ui .swb-rel .button.swb-button-primary {
+	font-size: 14px;
+	padding: 10px 20px;
+}
+
+/* WordPress's own disabled style is grey on nothing, with !important. */
+.wp-core-ui .swb-rel .button.swb-button-primary:disabled {
+	background: #6b7280 !important;
+	box-shadow: none !important;
+	color: #fff !important;
+	cursor: not-allowed;
+	opacity: 1;
+	transform: none;
+}
